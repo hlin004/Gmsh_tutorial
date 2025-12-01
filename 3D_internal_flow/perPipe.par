@@ -1,0 +1,29 @@
+[GENERAL] 
+stopAt = numSteps
+numSteps = 50
+writeControl = timeStep
+writeInterval = 10
+
+#dt = 1.0e-2
+timeStepper = bdf2
+variabledt = yes
+targetCFL = 0.4
+
+dealiasing = yes
+
+[MESH]
+numberOfBCFields = 1
+
+[PROBLEMTYPE]
+equation = incompNS
+
+[PRESSURE]
+residualTol = 1e-04
+residualProj = yes
+
+[VELOCITY]
+density = 1.
+viscosity = -20 #Re_diameter
+residualTol = 1e-06
+residualProj = yes
+
