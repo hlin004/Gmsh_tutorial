@@ -1,0 +1,20 @@
+[GENERAL]
+stopAt = endTime
+endTime  = 5
+writeControl = runTime
+writeInterval = 1
+
+#dt = 1.0e-4
+variableDT = yes
+targetCFL = 0.4
+
+[VELOCITY]
+density = 1       #kg/m3
+viscosity = -20   #Re
+
+[PRESSURE]
+writeToFieldFile = yes
+
+[MESH]
+writeToFieldFile = yes 
+
