@@ -167,6 +167,7 @@ c      implicit none
       include 'SIZE'
       include 'TOTAL'
 
+    ! https://nek5000.github.io/NekDoc/tools/gmsh2nek.html 
 	call setbc(2,1,'W  ') ! set bcID 2 to wall for field 1 (velocity)
 	call setbc(3,1,'SYM') ! set bcID 3 to symmetry for field 1 (velocity)
 	call setbc(4,1,'v  ') ! set bcID 4 to inlet for field 1 (velocity)
